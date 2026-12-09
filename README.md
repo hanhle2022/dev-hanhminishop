@@ -47,7 +47,7 @@ Mọi link trong site là link tương đối nên chạy được dưới đư�
 Mỗi trang có snippet **đồng bộ** (không async) trong `<head>`, đặt ngay sau script đẩy attribute:
 
 ```html
-<script src="https://cdn.optimizely.com/js/4850226442272768.js"></script>
+<script src="https://optimizely-staging.s3.amazonaws.com/js/4850226442272768.js"></script>
 ```
 
 URL này được suy ra từ Project ID, **chưa kiểm chứng**. Hãy đối chiếu với Project Settings → Implementation. Nếu khác, đổi hàng loạt (chạy trong thư mục gốc của site):
